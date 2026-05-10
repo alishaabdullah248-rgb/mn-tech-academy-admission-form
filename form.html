@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SSTUDENT FORM</title>
+</head>
+
+<body>
+<h1 align="center" >STUDENT FORM</h1>
+<form action="#" method="post" enctype="multipart/form-data">
+<fieldset>
+    <legend><b>1. Student Personal Information</b></legend><br>
+
+    <label for="fullname">Full Name:</label><br>
+    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required><br>
+
+    <label for="fathername">Father Name:</label><br>
+    <input type="text" id="fathername" name="fathername" placeholder="Enter father name" required><br>
+    
+    <label for="cnic">CNIC / B-Form Number:</label><br>
+    <input type="text" id="cnic" name="cnic" placeholder="XXXXX-XXXXXXX-X" required><br>
+    
+    <label for="dob">Date of Birth:</label><br>
+    <input type="date" id="dob" name="dob" required><br>
+        
+    <label>Gender:</label><br>
+    <input type="radio" id="male" name="gender" value="Male">
+    <label for="male">Male</label>
+    <input type="radio" id="female" name="gender" value="Female">
+    <label for="female">Female</label>
+    <input type="radio" id="other" name="gender" value="Other">
+    <label for="other">Other</label><br>
+    
+    <label for="email">Email Address:</label><br>
+    <input type="email" id="email" name="email" placeholder="example@gmail.com" required><br>
+            
+    <label for="phone">Phone Number:</label><br>
+    <input type="tel" id="phone" name="phone" placeholder="03XX-XXXXXXX" required><br>
+           
+    <label for="address">Address:</label><br>
+    <textarea id="address" name="address" rows="4" cols="40" placeholder="Enter your complete address"></textarea><br>
+            
+    <label for="city">City:</label><br>
+    <input type="text" id="city" name="city" placeholder="Enter your city"><br>
+            
+
+</fieldset>
+<br>
+<fieldset>
+    <legend><b>2. Academic Information</b></legend><br>
+
+    <label for="qualification">Last Qualification:</label><br>
+    <select id="qualification" name="qualification">
+        <option value="">-- Select Qualification --</option>
+        <option value="Matric">Matric</option>
+        <option value="Intermediate">Intermediate</option>
+        <option value="Bachelor">Bachelor</option>
+        <option value="Master">Master</option>
+    </select><br>
+            
+    <label for="school">School / College Name:</label><br>
+    <input type="text" id="school" name="school" placeholder="Enter institute name"><br>
+            
+    <label for="grade">Percentage / Grade:</label><br>
+    <input type="text" id="grade" name="grade" placeholder="e.g. 85% or A+"><br>
+           
+    <label for="year">Passing Year:</label><br>
+    <input type="number" id="year" name="year" placeholder="2027"><br>
+            
+</fieldset>
+<br>
+<fieldset>
+    <legend><b>3. Course Selection</b></legend><br>
+    
+    <label for="course">Course Name:</label>
+
+    <select id="course" name="course">
+        <option value="">-- Select Course --</option>
+        <option value="Web Development">Web Development</option>
+        <option value="Graphic Designing">Graphic Designing</option>
+        <option value="Mobile App Development">Mobile App Development</option>
+        <option value="Digital Marketing">Digital Marketing</option>
+    </select><br><br>
+            
+    <label for="timing">Course Timing:</label>
+
+    <select id="timing" name="timing">
+        <option value=""><b>Select Timing</b></option>
+        <option value="Morning">Morning</option>
+        <option value="Evening">Evening</option>
+        <option value="Weekend">Weekend</option>
+    </select><br><br>
+            
+    <label>Mode:</label>
+    <input type="radio" id="online" name="mode" value="Online">
+    <label for="online">Online</label>
+    <input type="radio" id="physical" name="mode" value="Physical">
+    <label for="physical">Physical</label><br>
+            
+</fieldset>
+<br>
+<fieldset>
+    <legend><b>4. Guardian Information</b></legend><br>
+
+    <label for="guardianname">Guardian Name:</label><br>
+    <input type="text" id="guardianname" name="guardianname" placeholder="Enter guardian name"><br>
+           
+    <label for="relation">Relation:</label><br>
+    <input type="text" id="relation" name="relation" placeholder="Father / Mother / Brother etc."><br>
+            
+    <label for="guardiancontact">Guardian Contact Number:</label><br>
+    <input type="tel" id="guardiancontact" name="guardiancontact" placeholder="03XX-XXXXXXX"><br>
+            
+    <label for="occupation">Guardian Occupation:</label><br>
+    <input type="text" id="occupation" name="occupation" placeholder="Enter occupation"><br>
+            
+</fieldset>
+<br>
+<fieldset>
+    <legend><b>5. Account Information</b></legend><br>
+
+    <label for="username">Username:</label><br>
+    <input type="text" id="username" name="username" placeholder="Enter username" required><br>
+         
+    <label for="password">Password:</label><br>
+    <input type="password" id="password" name="password" placeholder="Enter password" required><br>
+           
+    <label for="confirmpassword">Confirm Password:</label><br>
+    <input type="password" id="confirmpassword" name="confirmpassword" placeholder="Re-enter password" required><br>
+          
+</fieldset>
+<br>
+<fieldset>
+    <legend><b>6. Additional Elements</b></legend><br>
+    
+    <label for="picture">Upload Student Picture:</label><br>
+    <input type="file" id="picture" name="picture"><br>
+            
+    <label for="documents">Upload Documents:</label><br>
+    <input type="file" id="documents" name="documents" multiple><br>
+            
+    <label for="message">Message / Notes:</label><br>
+    <textarea id="message" name="message" rows="5" cols="50" placeholder="Write any additional notes here"></textarea><br>
+            
+    <input type="checkbox" id="terms" name="terms" required>
+    <label for="terms">I agree to the Terms & Conditions</label><br><br>
+
+    <input type="submit" value="Submit Form">
+    <input type="reset" value="Reset Form"><br>
+           
+</fieldset>
+</form>
+</body>
+</html>
